@@ -1,0 +1,12 @@
+[project]
+name = "fatcorp-bridgeport"
+version = "1.0.0"
+description = "Fail-closed local control-plane dispatcher with Ed25519 grants and hash-chained JSONL audit logs"
+requires-python = ">=3.10"
+dependencies = [
+    "cryptography>=42.0.0",
+]
+
+[project.scripts]
+bridgeportd = "bridgeport_daemon:main"
+bridgeport-verify = "verify_audit_chain:main"
